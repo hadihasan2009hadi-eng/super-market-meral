@@ -1,5 +1,8 @@
 {
-  "storeName": "اسم المحل",
-  "updatedAt": "",
-  "products": []
+  "storeName": "اسم محلك",
+  "updatedAt": "...",
+  "products": [
+    { "name": "شاي", "price": 1500 },
+    { "name": "سكر", "price": 2000 }
+  ]
 }
