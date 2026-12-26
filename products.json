@@ -1,8 +1,22 @@
 {
-  "storeName": "اسم محلك",
-  "updatedAt": "...",
+  "storeName": "😏 هادي حسن 😏",
+  "updatedAt": "2026-12-26T16:52:19.692Z",
   "products": [
-    { "name": "شاي", "price": 1500 },
-    { "name": "سكر", "price": 2000 }
+    {
+      "name": "سكر",
+      "price": 200
+    },
+    {
+      "name": "متة",
+      "price": 125
+    },
+    {
+      "name": "شاي",
+      "price": 25
+    },
+    {
+      "name": "سطل",
+      "price": 300
+    }
   ]
 }
